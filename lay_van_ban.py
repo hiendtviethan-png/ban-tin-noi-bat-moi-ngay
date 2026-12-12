@@ -29,10 +29,18 @@ PDF_TOI_DA = 60 * 1024 * 1024   # bỏ qua file lớn hơn 60 MB
 SO_TRANG_ANH = 4                # số trang scan lưu lại cho Claude đọc
 
 
-def tai(url, timeout=40):
+def tai(url, timeout=60, so_lan=3):
+    """Tải URL; moet.gov.vn đôi khi phản hồi chậm nên thử lại vài lần."""
+    import time
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (news-digest)"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for lan in range(so_lan):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except (TimeoutError, OSError):
+            if lan == so_lan - 1:
+                raise
+            time.sleep(5 * (lan + 1))
 
 
 def chu(s):
