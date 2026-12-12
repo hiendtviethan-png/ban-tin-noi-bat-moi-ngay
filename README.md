@@ -8,6 +8,8 @@ Công cụ tạo bản tin tối (tiếng Việt) cho giáo viên. Mỗi bản t
   Tin lấy từ RSS của VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, VietnamNet.
 - **Link trích dẫn** cho từng tin (bài gốc + các báo cùng đưa tin), đánh số và liệt kê ở cuối trang.
 
+**Xem bản tin trên web / điện thoại:** https://hiendtviethan-png.github.io/ban-tin-noi-bat-moi-ngay/
+
 Claude chọn lọc và viết tóm tắt theo [HUONG_DAN_CLAUDE.md](HUONG_DAN_CLAUDE.md); một lịch hẹn trong app Claude
 chạy việc này lúc 20:00 mỗi ngày.
 
@@ -20,6 +22,7 @@ chạy việc này lúc 20:00 mỗi ngày.
 | `tao_ban_tin.py` | Biến `du_lieu/ban_tin_<ngày>.json` thành trang HTML |
 | `HUONG_DAN_CLAUDE.md` | Các bước, tiêu chí chọn tin và mẫu JSON cho Claude |
 | `BAN_TIN_MOI_NHAT.html` | Bản tin mới nhất (mở bằng trình duyệt) |
+| `index.html` | Bản sao bản tin mới nhất, làm trang chủ GitHub Pages |
 | `ban_tin/` | Lưu trữ bản tin các ngày |
 | `du_lieu/ban_tin_<ngày>.json` | Nội dung bản tin đã chọn và tóm tắt |
 | `du_lieu/van_ban_da_dua.json` | Các văn bản đã đưa vào bản tin (để không lặp lại) |

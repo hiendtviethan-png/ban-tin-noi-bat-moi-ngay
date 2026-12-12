@@ -210,7 +210,10 @@ def main():
     trang = dung_trang(du_lieu, ngay, cac_ngay)
     # Trang lưu trữ nằm trong ban_tin/, nên link sang ngày khác là cùng thư mục
     (thu_muc_out / f"ban_tin_{ngay}.html").write_text(trang.replace('href="ban_tin/', 'href="'), encoding="utf-8")
-    (THU_MUC / "BAN_TIN_MOI_NHAT.html").write_text(trang, encoding="utf-8")
+    if ngay == cac_ngay[0]:
+        # Bản mới nhất: mở trên máy (BAN_TIN_MOI_NHAT.html) và trang chủ web GitHub Pages (index.html)
+        (THU_MUC / "BAN_TIN_MOI_NHAT.html").write_text(trang, encoding="utf-8")
+        (THU_MUC / "index.html").write_text(trang, encoding="utf-8")
     ghi_da_dua(du_lieu)
     sys.stdout.reconfigure(encoding="utf-8")
     print(f"Đã tạo bản tin {ngay}: {THU_MUC / 'BAN_TIN_MOI_NHAT.html'}")
