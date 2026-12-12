@@ -15,7 +15,17 @@ Thư mục làm việc: thư mục chứa file này.
 5. Chạy `python tao_ban_tin.py` để tạo `BAN_TIN_MOI_NHAT.html` và bản lưu trong `ban_tin/`.
    Script này cũng tự ghi nhớ các văn bản đã đưa (để hôm sau không lặp lại).
 6. Mở bản tin cho người dùng xem: PowerShell `Start-Process BAN_TIN_MOI_NHAT.html`.
-7. Trả lời ngắn gọn trong chat: câu "điểm chính hôm nay", các văn bản mới (nếu có) và danh sách tiêu đề đã chọn.
+7. Đẩy bản tin lên GitHub (repo riêng tư `hiendtviethan-png/ban-tin-noi-bat-moi-ngay`, nhánh `main`):
+   ```powershell
+   git pull --rebase
+   git add -A
+   git commit -m "Bản tin <ngày>"
+   git push
+   ```
+   `.gitignore` đã loại PDF/ảnh văn bản và dữ liệu thô, nên chỉ bản tin HTML, file tóm tắt JSON và
+   `van_ban_da_dua.json` được đẩy lên. Nếu không có gì thay đổi thì bỏ qua commit. Nếu `pull`/`push` lỗi
+   (mất mạng, xung đột, hết đăng nhập), **không** dùng `--force` hay xóa lịch sử — chỉ báo lỗi trong câu trả lời.
+8. Trả lời ngắn gọn trong chat: câu "điểm chính hôm nay", các văn bản mới (nếu có) và danh sách tiêu đề đã chọn.
 
 ## Văn bản mới của Bộ GD-ĐT
 
