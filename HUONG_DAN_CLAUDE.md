@@ -17,7 +17,7 @@ Thư mục làm việc: thư mục chứa file này.
 6. Mở bản tin cho người dùng xem: PowerShell `Start-Process BAN_TIN_MOI_NHAT.html`.
 7. Đẩy bản tin lên GitHub (repo riêng tư `hiendtviethan-png/ban-tin-noi-bat-moi-ngay`, nhánh `main`):
    ```powershell
-   git pull --rebase
+   git pull --rebase --autostash
    git add -A
    git commit -m "Bản tin <ngày>"
    git push
