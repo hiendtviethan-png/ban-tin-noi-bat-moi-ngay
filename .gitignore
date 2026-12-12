@@ -1,0 +1,13 @@
+# Dữ liệu tải về (lớn, tạo lại được mỗi ngày)
+du_lieu/van_ban/
+du_lieu/tin_tho_*.json
+du_lieu/van_ban_2*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Hệ điều hành
+Thumbs.db
+desktop.ini
+.DS_Store
