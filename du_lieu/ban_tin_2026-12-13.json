@@ -1,169 +1,159 @@
 {
   "ngay": "2026-12-13",
-  "diem_chinh": "Hôm nay không có văn bản mới của Bộ GD-ĐT. Tin giáo dục nổi bật là chính sách hỗ trợ giáo viên mầm non ở TP.HCM và tình trạng thiếu gần 4.900 giáo viên ở Ninh Bình. Về tài chính, đáng chú ý là đề xuất miễn nộp hồ sơ khai thuế cho hàng triệu người và việc gần 300 cổ phiếu chuyển từ HNX sang HoSE từ 28/12.",
+  "diem_chinh": "Hôm nay không có văn bản mới của Bộ GD-ĐT. Giáo dục tập trung vào dự thảo Quy chế thi tốt nghiệp THPT 2027 (thêm căn cứ hủy kết quả thi, đề xuất thêm chứng chỉ tiếng Anh được miễn thi, quy định dữ liệu camera giám sát). Đáng chú ý khác: Nghị định 436/2026 quy định đóng tài khoản ngân hàng không giao dịch từ 3 năm, và loạt cảnh báo trẻ bị thương nặng vì điện thoại phát nổ khi vừa sạc vừa dùng.",
+  "van_ban": [],
+  "van_ban_khac": [],
   "tin": [
     {
       "linh_vuc": "Giáo dục",
-      "tieu_de": "TPHCM: Giáo viên mầm non đủ điều kiện được hỗ trợ một năm lương",
+      "tieu_de": "Điểm mới trong xử lý vi phạm Quy chế thi tốt nghiệp THPT 2027",
       "bao": "Dân Trí",
-      "ngay": "2026-12-12 18:21",
-      "link": "https://dantri.com.vn/giao-duc/tphcm-giao-vien-mam-non-du-dieu-kien-duoc-ho-tro-mot-nam-luong-20261212175809511.htm",
-      "tom_tat": "Sở GD-ĐT TP.HCM yêu cầu các địa phương khẩn trương rà soát và công khai danh sách trẻ em, giáo viên mầm non đủ điều kiện hưởng chính sách hỗ trợ, trong đó giáo viên mầm non đủ điều kiện được hỗ trợ một năm lương. Sở yêu cầu chi trả đúng đối tượng, không bỏ sót quyền lợi.",
-      "vi_sao": "Giáo viên mầm non ở TP.HCM nên kiểm tra mình có trong danh sách công khai của địa phương hay không.",
+      "ngay": "2026-12-13 10:00",
+      "link": "https://dantri.com.vn/giao-duc/diem-moi-trong-xu-ly-vi-pham-quy-che-thi-tot-nghiep-thpt-2027-20261212213726199.htm",
+      "tom_tat": "So với năm 2026, dự thảo Quy chế thi tốt nghiệp THPT 2027 của Bộ GD-ĐT dự kiến bổ sung căn cứ hủy kết quả thi nếu phát hiện vi phạm qua xác minh đơn thư. Dự thảo cũng bổ sung quy trình xử lý khi camera giám sát gặp sự cố và giới hạn việc trích xuất, sao chép, cung cấp dữ liệu ghi hình.",
+      "vi_sao": "Giáo viên làm coi thi, chấm thi và học sinh lớp 12 cần nắm sớm các quy định xử lý vi phạm mới (đây vẫn là dự thảo).",
       "nguon_khac": [
-        {
-          "bao": "Thanh Niên",
-          "tieu_de": "Chỉ đạo mới của Sở GD-ĐT TP.HCM về chi trả chính sách cho trẻ em, giáo viên",
-          "link": "https://thanhnien.vn/chi-dao-moi-cua-so-gd-dt-tphcm-ve-chi-tra-chinh-sach-cho-tre-em-giao-vien-185261208185110736.htm"
-        }
+        {"bao": "Dân Trí", "tieu_de": "Lắp camera giám sát thi tốt nghiệp THPT: Ai được trích xuất dữ liệu?", "link": "https://dantri.com.vn/giao-duc/lap-camera-giam-sat-thi-tot-nghiep-thpt-ai-duoc-trich-xuat-du-lieu-20261212003908571.htm"}
       ]
     },
     {
       "linh_vuc": "Giáo dục",
-      "tieu_de": "Ninh Bình thiếu gần 4.900 giáo viên",
-      "bao": "Thanh Niên",
-      "ngay": "2026-12-12 10:28",
-      "link": "https://thanhnien.vn/ninh-binh-thieu-gan-4900-giao-vien-185261212084024381.htm",
-      "tom_tat": "Theo Đề án phát triển đội ngũ nhà giáo và cán bộ quản lý, Ninh Bình đang thiếu 4.869 giáo viên so với định mức. Bậc mầm non thiếu nhiều nhất, 1.814 người.",
-      "vi_sao": "Bức tranh thiếu giáo viên vẫn rất lớn ở các địa phương, đặc biệt là mầm non, đúng lúc Bộ vừa ban hành thông tư mới về định mức nhân sự trường học."
+      "tieu_de": "Đề xuất thêm một chứng chỉ ngoại ngữ được miễn thi tốt nghiệp THPT",
+      "bao": "Dân Trí",
+      "ngay": "2026-12-13 09:00",
+      "link": "https://dantri.com.vn/giao-duc/de-xuat-them-mot-chung-chi-ngoai-ngu-duoc-mien-thi-tot-nghiep-thpt-20261212230609489.htm",
+      "tom_tat": "Sau quá trình lấy ý kiến cho dự thảo Quy chế thi tốt nghiệp THPT 2027, một chứng chỉ tiếng Anh nữa được đề xuất bổ sung vào danh mục chứng chỉ được miễn thi môn ngoại ngữ.",
+      "vi_sao": "Ảnh hưởng trực tiếp tới việc học sinh lớp 12 chọn ôn thi hay thi chứng chỉ ngoại ngữ để được miễn thi.",
+      "nguon_khac": []
     },
     {
       "linh_vuc": "Giáo dục",
-      "tieu_de": "Những trường đại học nào đã công bố phương thức tuyển sinh năm 2027?",
+      "tieu_de": "Trường học \"nhức đầu\" vì sinh viên thực tập dùng AI soạn giáo án",
+      "bao": "Dân Trí",
+      "ngay": "2026-12-13 15:00",
+      "link": "https://dantri.com.vn/giao-duc/truong-hoc-nhuc-dau-vi-sinh-vien-thuc-tap-dung-ai-soan-giao-an-20261213093353695.htm",
+      "tom_tat": "Không chỉ học sinh phổ thông sao chép bài từ AI, nhiều trường đang gặp khó khi cả sinh viên sư phạm đi thực tập cũng dùng AI để soạn giáo án mà thiếu sự nghiên cứu.",
+      "vi_sao": "Đặt ra câu hỏi về cách hướng dẫn dùng AI có trách nhiệm trong soạn bài – vấn đề sát sườn với giáo viên hướng dẫn thực tập và năng lực số của giáo viên.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Công nghệ & AI",
+      "tieu_de": "Tội phạm mạng dùng AI vượt sinh trắc học, chuyên gia khuyến nghị bảo mật ứng dụng từ gốc",
       "bao": "Tuổi Trẻ",
-      "ngay": "2026-12-12 16:37",
-      "link": "https://tuoitre.vn/nhung-truong-dai-hoc-nao-da-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-100261212130831742.htm",
-      "tom_tat": "Một số trường đại học đã bắt đầu công bố phương thức tuyển sinh năm 2027, kèm nhiều thông tin về điều kiện đăng ký. Trong đó có một trường đại học ở Hà Nội bỏ xét tuyển bằng điểm thi SAT.",
-      "vi_sao": "Thông tin cần có để tư vấn hướng nghiệp và chọn môn thi cho học sinh lớp 12.",
-      "nguon_khac": [
-        {
-          "bao": "VietnamNet",
-          "tieu_de": "Một trường đại học ở Hà Nội bỏ xét tuyển bằng điểm thi SAT",
-          "link": "https://vietnamnet.vn/mot-truong-dai-hoc-o-ha-noi-bo-xet-tuyen-bang-diem-thi-sat-2584425.html"
-        }
-      ]
+      "ngay": "2026-12-13 14:58",
+      "link": "https://tuoitre.vn/toi-pham-mang-dung-ai-vuot-sinh-trac-hoc-chuyen-gia-khuyen-nghi-bao-mat-ung-dung-tu-goc-100261213144236708.htm",
+      "tom_tat": "Cùng với kinh tế số, hàng loạt thủ đoạn tấn công mạng dùng trí tuệ nhân tạo và mã độc nhắm vào thiết bị di động xuất hiện, trong đó có cách dùng AI để vượt qua xác thực sinh trắc học. Chuyên gia khuyến nghị bảo mật ứng dụng ngay từ khâu phát triển.",
+      "vi_sao": "Xác thực sinh trắc học đang dùng rộng rãi cho ngân hàng, VNeID; hiểu rủi ro giúp thầy cô tự bảo vệ và nhắc nhở học sinh, phụ huynh.",
+      "nguon_khac": []
     },
     {
       "linh_vuc": "Công nghệ & AI",
-      "tieu_de": "Chuyên gia: Sinh viên biết dùng AI vẫn khó xin việc nếu thiếu kỹ năng này",
-      "bao": "Dân Trí",
-      "ngay": "2026-12-12 15:20",
-      "link": "https://dantri.com.vn/cong-nghe/chuyen-gia-sinh-vien-biet-dung-ai-van-kho-xin-viec-neu-thieu-ky-nang-nay-20261211110244477.htm",
-      "tom_tat": "Những công việc đơn giản từng giúp sinh viên mới tốt nghiệp tích lũy kinh nghiệm đang dần do AI đảm nhận. Chuyên gia cho rằng biết dùng AI là chưa đủ: người trẻ phải đáp ứng yêu cầu cao hơn để cạnh tranh.",
-      "vi_sao": "Gợi ý cho giáo viên khi định hướng kỹ năng cho học sinh trong thời đại AI, không chỉ dạy cách dùng công cụ."
-    },
-    {
-      "linh_vuc": "Công nghệ & AI",
-      "tieu_de": "Hướng dẫn tích hợp tài khoản thanh toán vào VNeID để nhận an sinh xã hội",
-      "bao": "Dân Trí",
-      "ngay": "2026-12-12 17:00",
-      "link": "https://dantri.com.vn/cong-nghe/huong-dan-tich-hop-tai-khoan-thanh-toan-vao-vneid-de-nhan-an-sinh-xa-hoi-20261211005139550.htm",
-      "tom_tat": "Dân Trí hướng dẫn tích hợp tài khoản thanh toán vào ứng dụng VNeID. Việc này giúp người dân nhận tiền an sinh xã hội nhanh, thuận lợi, và được miễn, giảm phí, lệ phí ở nhiều thủ tục hành chính.",
-      "vi_sao": "Thao tác thực tế, hữu ích cho cả gia đình và có thể hướng dẫn phụ huynh, học sinh lớn."
-    },
-    {
-      "linh_vuc": "Công nghệ & AI",
-      "tieu_de": "Đà Nẵng đặt mục tiêu có kỳ lân công nghệ vào năm 2030",
-      "bao": "VnExpress",
-      "ngay": "2026-12-12 20:34",
-      "link": "https://vnexpress.net/da-nang-dat-muc-tieu-co-ky-lan-cong-nghe-vao-nam-2030-5155489.html",
-      "tom_tat": "Đà Nẵng triển khai 17 cơ chế hỗ trợ, đặt mục tiêu có một startup công nghệ được định giá trên 1 tỷ USD (\"kỳ lân\") vào năm 2030.",
-      "vi_sao": "Thêm một địa phương đặt cược vào khởi nghiệp công nghệ, mở ra cơ hội nghề nghiệp mới cho học sinh, sinh viên."
-    },
-    {
-      "linh_vuc": "Tài chính & Đầu tư",
-      "tieu_de": "Miễn nộp hồ sơ khai thuế cho nhóm 03 và 06, tiết kiệm hàng ngàn tỉ",
+      "tieu_de": "OpenAI tăng gấp 3 hạn mức sử dụng GPT-6.3 Astra",
       "bao": "Thanh Niên",
-      "ngay": "2026-12-12 21:03",
-      "link": "https://thanhnien.vn/mien-nop-ho-so-khai-thue-cho-nhom-03-va-06-tiet-kiem-hang-ngan-ti-185261212183254531.htm",
-      "tom_tat": "Người nộp thuế diện 03 và 06 đủ điều kiện dự kiến được miễn nộp hồ sơ khai thuế. Chính sách giúp giảm hơn 23,38 triệu tờ khai, tiết kiệm gần 3.256 tỉ đồng chi phí kê khai, và dự kiến được ban hành ngay trong tháng 12.",
-      "vi_sao": "Có thể giảm thủ tục cho nhiều người làm công ăn lương; nên theo dõi khi văn bản chính thức ban hành."
+      "ngay": "2026-12-13 16:07",
+      "link": "https://thanhnien.vn/openai-tang-gap-3-han-muc-su-dung-gpt-63-astra-185261213154952015.htm",
+      "tom_tat": "Mô hình GPT-6.3 Astra mới của OpenAI hỗ trợ tiếp nhận trực tiếp video và âm thanh; người dùng ChatGPT Plus được hưởng hạn mức sử dụng gấp 3 lần.",
+      "vi_sao": "Khả năng xử lý video, âm thanh trực tiếp mở thêm cách dùng AI trong soạn học liệu và hỗ trợ dạy học.",
+      "nguon_khac": []
     },
     {
-      "linh_vuc": "Tài chính & Đầu tư",
-      "tieu_de": "Gần 300 cổ phiếu HNX sang HoSE từ 28/12: Những thay đổi nhà đầu tư cần biết",
-      "bao": "Dân Trí",
-      "ngay": "2026-12-12 06:04",
-      "link": "https://dantri.com.vn/kinh-doanh/gan-300-co-phieu-hnx-sang-hose-tu-2812-nhung-thay-doi-nha-dau-tu-can-biet-20261211213749278.htm",
-      "tom_tat": "Từ ngày 28/12, gần 300 cổ phiếu sẽ chuyển từ sàn HNX sang HoSE. HoSE vừa công bố các quy định giao dịch áp dụng cho nhóm cổ phiếu chuyển sàn này.",
-      "vi_sao": "Người đang nắm giữ cổ phiếu trên HNX nên đọc kỹ thay đổi về quy định giao dịch trước ngày 28/12."
-    },
-    {
-      "linh_vuc": "Tài chính & Đầu tư",
-      "tieu_de": "4 năm, nhà đầu tư nước ngoài bán ròng 14,4 tỷ USD chứng khoán Việt",
-      "bao": "Dân Trí",
-      "ngay": "2026-12-12 17:09",
-      "link": "https://dantri.com.vn/kinh-doanh/4-nam-nha-dau-tu-nuoc-ngoai-ban-rong-144-ty-usd-chung-khoan-viet-20261212163805255.htm",
-      "tom_tat": "Nhà đầu tư nước ngoài đã bán ròng hơn 5,2 tỷ USD từ đầu năm, nâng tổng mức bán ròng trong 4 năm lên 14,4 tỷ USD. Chuyên gia đã đưa ra dự báo về thời điểm xu hướng này đảo chiều.",
-      "vi_sao": "Giải thích một phần vì sao thị trường chứng khoán thiếu lực đỡ trong thời gian dài."
-    },
-    {
-      "linh_vuc": "Sức khỏe",
-      "tieu_de": "Hơn 20.000 lương y đang bị 'vướng' khâu cấp chứng nhận, làm gì để gỡ?",
+      "linh_vuc": "Công nghệ & AI",
+      "tieu_de": "Nvidia chuyển sang hình thức cho thuê chip AI để ngăn buôn lậu",
       "bao": "Tuổi Trẻ",
-      "ngay": "2026-12-12 17:10",
-      "link": "https://tuoitre.vn/hon-20000-luong-y-dang-bi-vuong-khau-cap-chung-nhan-lam-gi-de-go-100261212162154452.htm",
-      "tom_tat": "Theo Viện trưởng Viện Đông y Việt Nam, trong gần 30.000 người hành nghề lương y, mới có gần 7.000 người được cấp chứng nhận và giấy phép hành nghề. Hơn 20.000 người vẫn đang chờ để được hành nghề hợp pháp.",
-      "vi_sao": "Liên quan trực tiếp tới an toàn khi người dân đi khám, bốc thuốc y học cổ truyền.",
+      "ngay": "2026-12-13 09:32",
+      "link": "https://tuoitre.vn/nvidia-chuyen-sang-hinh-thuc-cho-thue-chip-ai-de-ngan-buon-lau-100261213090953463.htm",
+      "tom_tat": "Nvidia sẽ chuyển sang cho thuê thay vì bán các hệ thống AI thế hệ mới Vera Rubin cho các nhà cung cấp dịch vụ điện toán đám mây trong khu vực, nhằm ngăn chip bị buôn lậu.",
+      "vi_sao": "Cho thấy chip AI đã trở thành tài nguyên chiến lược, ảnh hưởng tới cách các nước và doanh nghiệp tiếp cận hạ tầng AI.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Tài chính & Đầu tư",
+      "tieu_de": "Tài khoản ngân hàng không giao dịch từ 3 năm sẽ bị đóng",
+      "bao": "Thanh Niên",
+      "ngay": "2026-12-13 09:15",
+      "link": "https://thanhnien.vn/tai-khoan-ngan-hang-khong-giao-dich-tu-3-nam-se-bi-dong-185261213085709632.htm",
+      "tom_tat": "Chính phủ vừa ban hành Nghị định số 436/2026, quy định cụ thể các trường hợp tài khoản ngân hàng sẽ bị đóng, trong đó có tài khoản không phát sinh giao dịch từ 3 năm.",
+      "vi_sao": "Nhiều người có tài khoản cũ ít dùng (kể cả tài khoản nhận lương, học bổng của học sinh) nên cần kiểm tra để tránh bị đóng ngoài ý muốn.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Tài chính & Đầu tư",
+      "tieu_de": "Những sức ép khiến lãi suất chưa thể giảm đồng loạt",
+      "bao": "Dân Trí",
+      "ngay": "2026-12-13 18:58",
+      "link": "https://dantri.com.vn/kinh-doanh/nhung-suc-ep-khien-lai-suat-chua-the-giam-dong-loat-20261213150054273.htm",
+      "tom_tat": "Sau khi Fed tăng lãi suất, việc hạ nhiệt mặt bằng lãi suất huy động trong nước phụ thuộc vào cải thiện thanh khoản, thông qua tăng giải ngân đầu tư công, huy động vốn quốc tế...",
+      "vi_sao": "Lãi suất huy động và cho vay tác động trực tiếp tới tiền tiết kiệm và khoản vay của các gia đình.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Tài chính & Đầu tư",
+      "tieu_de": "Giá vàng hôm nay 13.12.2026: Đi xuống khiến người mua lỗ đến 7 triệu sau một tuần",
+      "bao": "Thanh Niên",
+      "ngay": "2026-12-13 07:39",
+      "link": "https://thanhnien.vn/gia-vang-hom-nay-13122026-di-xuong-khien-nguoi-mua-lo-den-7-trieu-sau-mot-tuan-185261213065354912.htm",
+      "tom_tat": "Giá vàng trong nước ghi nhận một tuần sụt giảm, cộng với chênh lệch mua – bán khiến người mua lỗ đến 7 triệu đồng sau một tuần. Theo VietnamNet, vàng miếng SJC vẫn cao hơn giá thế giới quy đổi khoảng 18 triệu đồng/lượng, trong khi vàng thế giới hướng tới mốc 3.800 USD/ounce.",
+      "vi_sao": "Cho thấy rủi ro từ chênh lệch mua – bán và chênh lệch với giá thế giới khi giao dịch vàng.",
       "nguon_khac": [
-        {
-          "bao": "Dân Trí",
-          "tieu_de": "Hơn 20.000 lương y \"bơ vơ\" vì chưa được công nhận",
-          "link": "https://dantri.com.vn/suc-khoe/hon-20000-luong-y-bo-vo-vi-chua-duoc-cong-nhan-20261212080701500.htm"
-        }
+        {"bao": "VietnamNet", "tieu_de": "Giá vàng hôm nay 13/12: SJC cao hơn thế giới 18 triệu đồng/lượng", "link": "https://vietnamnet.vn/gia-vang-hom-nay-13-12-sjc-van-chiu-ap-luc-lon-2584595.html"},
+        {"bao": "Dân Trí", "tieu_de": "Yếu tố phía sau khiến giá vàng không tăng như kỳ vọng", "link": "https://dantri.com.vn/kinh-doanh/yeu-to-phia-sau-khien-gia-vang-khong-tang-nhu-ky-vong-20261213064706693.htm"}
       ]
     },
     {
       "linh_vuc": "Sức khỏe",
-      "tieu_de": "Nghiên cứu vaccine zona ngừa nhồi máu cơ tim, đột quỵ",
+      "tieu_de": "Điện thoại phát nổ khi đang sạc, bé trai 12 tuổi mất một mắt",
       "bao": "VnExpress",
-      "ngay": "2026-12-12 15:00",
-      "link": "https://vnexpress.net/nghien-cuu-vaccine-zona-ngua-nhoi-mau-co-tim-dot-quy-5154911.html",
-      "tom_tat": "Hãng dược GSK khởi động thử nghiệm lâm sàng giai đoạn III với hơn 16.000 người, để xem vaccine zona tái tổ hợp có giúp giảm nhồi máu cơ tim và đột quỵ hay không. Đây là nghiên cứu, chưa phải kết luận.",
-      "vi_sao": "Hướng nghiên cứu đáng theo dõi về phòng bệnh tim mạch, nhất là với người trung niên và cao tuổi.",
+      "ngay": "2026-12-13 16:53",
+      "link": "https://vnexpress.net/dien-thoai-phat-no-khi-dang-sac-be-trai-12-tuoi-mat-mot-mat-5155649.html",
+      "tom_tat": "Một bé trai 12 tuổi ở Lào Cai vừa dùng điện thoại vừa sạc pin thì máy phát nổ, mảnh vỡ bắn vào mặt, hai mắt và hai tay. Bé phải phẫu thuật bỏ nhãn cầu mắt phải, mắt trái cũng bị vết thương xuyên nhãn cầu, đe dọa thị lực.",
+      "vi_sao": "Lời cảnh báo cần nhắc học sinh và phụ huynh: không vừa sạc vừa dùng điện thoại.",
       "nguon_khac": [
-        {
-          "bao": "Dân Trí",
-          "tieu_de": "Vaccine ngừa bệnh zona được thử nghiệm để kiểm tra khả năng giảm đột quỵ",
-          "link": "https://dantri.com.vn/suc-khoe/vaccine-ngua-benh-zona-duoc-thu-nghiem-de-kiem-tra-kha-nang-giam-dot-quy-20261212011618174.htm"
-        }
+        {"bao": "Tuổi Trẻ", "tieu_de": "Điện thoại phát nổ khi vừa sạc vừa dùng, bé trai 12 tuổi mất một mắt", "link": "https://tuoitre.vn/dien-thoai-phat-no-khi-vua-sac-vua-dung-be-trai-12-tuoi-mat-mot-mat-100261213154938913.htm"},
+        {"bao": "Dân Trí", "tieu_de": "Điện thoại nổ khi đang sạc, bé trai 12 tuổi mất một mắt", "link": "https://dantri.com.vn/suc-khoe/dien-thoai-no-khi-dang-sac-be-trai-12-tuoi-mat-mot-mat-20261213134346292.htm"},
+        {"bao": "VietnamNet", "tieu_de": "Điện thoại bất ngờ phát nổ khiến bé trai phải lên bàn mổ cấp cứu", "link": "https://vietnamnet.vn/dien-thoai-bat-ngo-phat-no-khien-be-trai-phai-len-ban-mo-cap-cuu-2584752.html"}
       ]
     },
     {
       "linh_vuc": "Sức khỏe",
-      "tieu_de": "Phó giám đốc phụ trách Bệnh viện Bạch Mai chỉ rõ 5 tác nhân gây đột quỵ",
-      "bao": "VietnamNet",
-      "ngay": "2026-12-12 13:45",
-      "link": "https://vietnamnet.vn/pho-giam-doc-phu-trach-benh-vien-bach-mai-chi-ro-5-tac-nhan-gay-dot-quy-2584479.html",
-      "tom_tat": "Lãnh đạo Bệnh viện Bạch Mai cảnh báo đột quỵ ngày càng đáng lo ở người trẻ, không chỉ người cao tuổi. Kiểm soát sớm 5 yếu tố gây bệnh là giải pháp quan trọng nhất.",
-      "vi_sao": "Nối tiếp con số 200.000 ca đột quỵ mỗi năm mà Bộ Y tế vừa nêu; bài viết giúp biết cần kiểm soát những yếu tố nào."
-    },
-    {
-      "linh_vuc": "Khoa học",
-      "tieu_de": "Năm 2027 có thể nóng nhất trong lịch sử",
-      "bao": "VnExpress",
-      "ngay": "2026-12-13 00:00",
-      "link": "https://vnexpress.net/nam-2027-co-the-nong-nhat-trong-lich-su-5155022.html",
-      "tom_tat": "Các chuyên gia khí tượng dự đoán năm 2027 sẽ lập kỷ lục nhiệt độ mới, do biến đổi khí hậu từ con người kết hợp với hiện tượng siêu El Nino.",
-      "vi_sao": "Chủ đề thời sự tốt cho các bài học về biến đổi khí hậu, và để chuẩn bị cho một năm có thể nắng nóng gay gắt."
-    },
-    {
-      "linh_vuc": "Khoa học",
-      "tieu_de": "Tàu vũ trụ Trung Quốc lấy mẫu vật đầu tiên từ \"vệ tinh” bí ẩn của Trái Đất",
+      "tieu_de": "Hà Nội thêm 48 ca tay chân miệng, 4 ca sởi trong một tuần",
       "bao": "Dân Trí",
-      "ngay": "2026-12-12 15:12",
-      "link": "https://dantri.com.vn/khoa-hoc/tau-vu-tru-trung-quoc-lay-mau-vat-dau-tien-tu-ve-tinh-bi-an-cua-trai-dat-20261209230326608.htm",
-      "tom_tat": "Tàu vũ trụ Thiên Vấn-2 của Trung Quốc đã lấy được mẫu vật từ một tiểu hành tinh bay gần Trái Đất. Thiên thể này được cho là mảnh vỡ thất lạc từ Mặt Trăng, và mẫu vật có thể giúp giải mã nguồn gốc của nó.",
-      "vi_sao": "Ví dụ sinh động về khám phá không gian, dễ dùng để khơi gợi hứng thú cho học sinh."
+      "ngay": "2026-12-13 16:00",
+      "link": "https://dantri.com.vn/suc-khoe/ha-noi-them-48-ca-tay-chan-mieng-4-ca-soi-trong-mot-tuan-20261213080019890.htm",
+      "tom_tat": "Từ đầu năm đến nay, Hà Nội ghi nhận 7.104 ca tay chân miệng và 424 ca sởi, không có trường hợp tử vong. CDC Hà Nội yêu cầu tăng cường giám sát dịch bệnh tại các cơ sở giáo dục.",
+      "vi_sao": "Trường học, nhất là mầm non và tiểu học, được yêu cầu trực tiếp tăng cường giám sát dịch bệnh.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Sức khỏe",
+      "tieu_de": "Bệnh viện Từ Dũ đưa vào hoạt động 400 giường BHYT chất lượng cao",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-13 16:24",
+      "link": "https://tuoitre.vn/benh-vien-tu-du-dua-vao-hoat-dong-400-giuong-bhyt-chat-luong-cao-100261213135712567.htm",
+      "tom_tat": "Sau 60 ngày thi công, khu M với 400 giường bệnh phục vụ người bệnh bảo hiểm y tế của Bệnh viện Từ Dũ (TP.HCM) đã đi vào hoạt động.",
+      "vi_sao": "Mở rộng khả năng tiếp cận dịch vụ sản phụ khoa chất lượng cho người có thẻ BHYT.",
+      "nguon_khac": [
+        {"bao": "Dân Trí", "tieu_de": "Bệnh viện Từ Dũ đưa vào hoạt động khu khám bệnh BHYT 400 giường", "link": "https://dantri.com.vn/suc-khoe/benh-vien-tu-du-dua-vao-hoat-dong-khu-kham-benh-bhyt-400-giuong-20261213132531016.htm"}
+      ]
     },
     {
       "linh_vuc": "Khoa học",
-      "tieu_de": "Loài người đang tàn phá sinh quyển Trái Đất nhanh đến mức nào?",
-      "bao": "Dân Trí",
-      "ngay": "2026-12-12 07:20",
-      "link": "https://dantri.com.vn/khoa-hoc/loai-nguoi-dang-tan-pha-sinh-quyen-trai-dat-nhanh-den-muc-nao-20261209231142578.htm",
-      "tom_tat": "Theo bài viết, lối sống tiêu thụ quá mức đang hủy diệt sự sống trên Trái Đất với tốc độ nhanh thứ hai trong lịch sử 4,54 tỷ năm, chỉ sau thiên thạch làm khủng long tuyệt chủng.",
-      "vi_sao": "Tư liệu cho giáo dục môi trường và tiêu dùng bền vững."
+      "tieu_de": "Khoa học biến gỗ balsa thành vật liệu trong suốt, bền như nhôm",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-13 11:38",
+      "link": "https://tuoitre.vn/khoa-hoc-bien-go-balsa-thanh-vat-lieu-trong-suot-ben-nhu-nhom-100261213105300273.htm",
+      "tom_tat": "Từ gỗ balsa nhẹ và xốp, các nhà khoa học Thụy Điển tạo ra màng vật liệu trong suốt, linh hoạt, có độ bền kéo riêng tương đương nhôm.",
+      "vi_sao": "Ví dụ sinh động về vật liệu mới từ nguồn tự nhiên, dùng được trong giờ Khoa học tự nhiên, Công nghệ.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Khoa học",
+      "tieu_de": "El Nino đánh thức hàng triệu hạt giống, sa mạc Atacama thành biển hoa",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-13 08:07",
+      "link": "https://tuoitre.vn/el-nino-danh-thuc-hang-trieu-hat-giong-sa-mac-atacama-thanh-bien-hoa-100261212231343105.htm",
+      "tom_tat": "Mưa lớn và tuyết hiếm gặp đã đánh thức hơn 200 loài thực vật, phủ hoa trên khoảng 17.000 km² ở sa mạc Atacama – một trong những sa mạc khô hạn nhất thế giới.",
+      "vi_sao": "Hình ảnh đẹp để khơi gợi học sinh tìm hiểu về khí hậu (El Nino) và khả năng thích nghi của thực vật.",
+      "nguon_khac": []
     }
   ]
 }
