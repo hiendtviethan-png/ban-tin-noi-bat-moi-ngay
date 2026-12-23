@@ -1,0 +1,401 @@
+{
+  "ngay": "2026-12-23",
+  "diem_chinh": "Bộ GD-ĐT ban hành quy chế tiếp nhận học sinh đầu cấp mới: thi lớp 10 năm 2027 vẫn gồm 3 môn, từ năm học 2028-2029 chỉ còn Toán và Ngữ văn. Bộ Y tế cảnh báo MERS-CoV sau 3 ca mắc ở Trung Quốc; VN-Index lùi về 1.606 điểm.",
+  "van_ban": [
+    {
+      "loai": "Thông tư",
+      "so_hieu": "113/2026/TT-BGDĐT",
+      "ten": "Thông tư ban hành Quy chế tiếp nhận học sinh đầu cấp giáo dục phổ thông",
+      "ngay": "22/12/2026",
+      "hieu_luc": "Từ 06/02/2027",
+      "het_han_gop_y": "",
+      "link": "https://moet.gov.vn/van-ban/van-ban-quy-pham-phap-luat/thong-tu-ban-hanh-quy-che-tiep-nhan-hoc-sinh-dau-cap-giao-duc-pho-thong.html?categoryId=101914860",
+      "link_pdf": "https://moet.gov.vn/upload/2007219/20261223/113_2026_TT_BGDDT.signed_d42f_4e5d4.pdf",
+      "ap_dung_cho": "Trường tiểu học, THCS, THPT, trường nhiều cấp học (gồm cả tư thục), cơ sở khác dạy Chương trình GDPT; Sở GD-ĐT, UBND cấp tỉnh và cấp xã. Trường chuyên biệt tiếp nhận học sinh theo quy chế riêng.",
+      "diem_moi": [
+        "Thi lớp 10 theo lộ trình: năm học 2027-2028 vẫn thi theo quy định cũ của Thông tư 30/2024. Từ năm học 2028-2029 chỉ còn 2 môn Toán và Ngữ văn (Ngữ văn 120 phút; Toán 90 hoặc 120 phút), chấm thang điểm 10, nội dung không vượt quá yêu cầu cần đạt của cấp THCS.",
+        "Lớp 10 có 3 cách tuyển: xét tuyển, thi tuyển, hoặc kết hợp cả hai. UBND cấp tỉnh quyết định cách làm cho từng trường hoặc nhóm trường.",
+        "Lớp 1: không được kiểm tra, đánh giá, phân loại hay tuyển chọn trẻ dưới bất kỳ hình thức nào.",
+        "Lớp 6: không tuyển chọn. Ngoại lệ là trường được giao nhiệm vụ bồi dưỡng học sinh năng khiếu thì được xét tuyển; tiêu chí phải công khai trước khi đăng ký, và em nào không trúng tuyển vẫn phải được bố trí chỗ học.",
+        "Điểm cộng vào lớp 10 theo quy chế mới: ưu tiên 1,0 hoặc 0,5 điểm tùy nhóm (chỉ hưởng mức cao nhất); điểm khuyến khích do tỉnh quy định, tổng không quá 1,0 điểm. Riêng năm học 2027-2028, tuyển thẳng, ưu tiên và khuyến khích vẫn theo quy định cũ.",
+        "Đăng ký chủ yếu trực tuyến, ai không có điều kiện thì được đăng ký trực tiếp. Trường không yêu cầu phụ huynh nộp lại giấy tờ đã có và khai thác được từ cơ sở dữ liệu."
+      ],
+      "luu_y": "Thầy cô dạy lớp 9 năm nay vẫn ôn cho học sinh theo phương án 3 môn; phương án 2 môn áp dụng từ kỳ tuyển sinh cho năm học 2028-2029, tức là lứa đang học lớp 8.",
+      "bai_bao": [
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "Bộ Giáo dục và Đào tạo 'chốt' thi lớp 10 ba môn, từ năm học tới thi hai môn",
+          "link": "https://tuoitre.vn/bo-giao-duc-va-dao-tao-chot-thi-lop-10-ba-mon-100261120160354192.htm"
+        },
+        {
+          "bao": "Thanh Niên",
+          "tieu_de": "Chốt thi 2 môn toán và ngữ văn vào lớp 10 nhưng lùi sang năm 2028",
+          "link": "https://thanhnien.vn/chot-thi-2-mon-toan-va-ngu-van-vao-lop-10-nhung-lui-sang-nam-2028-18526122312133153.htm"
+        },
+        {
+          "bao": "VietnamNet",
+          "tieu_de": "Năm học 2028-2029, thi lớp 10 chỉ 2 môn Toán và Ngữ văn",
+          "link": "https://vietnamnet.vn/nam-hoc-2028-2029-thi-lop-10-chi-2-mon-toan-va-ngu-van-2587809.html"
+        },
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "Vì sao Bộ GD-ĐT chọn toán, văn làm hai môn thi vào lớp 10 từ năm 2028?",
+          "link": "https://tuoitre.vn/vi-sao-bo-gd-dt-chon-toan-van-lam-hai-mon-thi-vao-lop-10-tu-nam-2028-100261223131016367.htm"
+        },
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "Bộ GD-ĐT giảm điểm ưu tiên vào lớp 10, tối đa 1 điểm",
+          "link": "https://tuoitre.vn/bo-gd-dt-giam-diem-uu-tien-vao-lop-10-toi-da-1-diem-100261223142317194.htm"
+        },
+        {
+          "bao": "VietnamNet",
+          "tieu_de": "Cấm các trường thi tuyển vào lớp 1 dưới mọi hình thức",
+          "link": "https://vietnamnet.vn/cam-cac-truong-thi-tuyen-vao-lop-1-duoi-moi-hinh-thuc-2587807.html"
+        },
+        {
+          "bao": "Thanh Niên",
+          "tieu_de": "'Ngoại lệ có điều kiện' trong tuyển sinh lớp 6",
+          "link": "https://thanhnien.vn/ngoai-le-co-dieu-kien-trong-tuyen-sinh-lop-6-185261223153951487.htm"
+        }
+      ]
+    },
+    {
+      "loai": "Thông tư",
+      "so_hieu": "114/2026/TT-BGDĐT",
+      "ten": "Thông tư sửa đổi, bổ sung một số điều của các Thông tư về lĩnh vực giáo dục phổ thông",
+      "ngay": "22/12/2026",
+      "hieu_luc": "Từ 06/02/2027",
+      "het_han_gop_y": "",
+      "link": "https://moet.gov.vn/van-ban/van-ban-quy-pham-phap-luat/thong-tu-sua-doi-bo-sung-mot-so-dieu-cua-cac-thong-tu-ve-linh-vuc-giao-duc-pho-thong.html?categoryId=101914860",
+      "link_pdf": "https://moet.gov.vn/upload/2007219/20261223/114_2026_TT_BGDDT.signed_1983_c64a2.pdf",
+      "ap_dung_cho": "Trường phổ thông dân tộc bán trú, nội trú; trường tiểu học dạy tiếng Việt cho trẻ dân tộc thiểu số trước lớp 1; giáo viên dạy tiếng dân tộc thiểu số; trường dạy học trực tuyến; hoạt động dạy thêm, học thêm; UBND cấp xã và Sở GD-ĐT.",
+      "diem_moi": [
+        "Phân rõ cấp quản lý: trường dân tộc bán trú tiểu học, THCS và trường dân tộc nội trú THCS do UBND cấp xã quản lý; trường nội trú có cấp THPT do Sở GD-ĐT quản lý.",
+        "Tuyển sinh trường dân tộc nội trú: học sinh dân tộc thiểu số và cha, mẹ hoặc người giám hộ cần thường trú từ 36 tháng liên tục tại vùng quy định. Học sinh dân tộc Kinh ở thôn, xã đặc biệt khó khăn được tuyển không quá 10% chỉ tiêu mới hằng năm.",
+        "Hồ sơ dự tuyển vào trường nội trú gồm bản kê khai thông tin và minh chứng ưu tiên (nếu có) khi chưa tra được trên cơ sở dữ liệu.",
+        "Dạy học trực tuyến: UBND cấp xã ban hành kế hoạch, lo hạ tầng và kinh phí tập huấn cho các trường mình quản lý. Mỗi năm hai lần, vào cuối mỗi học kỳ, nhà trường đánh giá rút kinh nghiệm và gửi kiến nghị về Sở.",
+        "Dạy thêm, học thêm: UBND cấp xã chịu trách nhiệm quản lý trên địa bàn, phải công khai số đường dây nóng để nhận phản ánh."
+      ],
+      "luu_y": "Đa phần nội dung là phân lại trách nhiệm cho cấp xã; trường nào đang có kế hoạch dạy học trực tuyến còn thời hạn thì vẫn dùng tiếp, chỉ sửa phần không còn phù hợp.",
+      "bai_bao": []
+    }
+  ],
+  "van_ban_khac": [],
+  "tin": [
+    {
+      "linh_vuc": "Giáo dục",
+      "tieu_de": "Bộ Giáo dục và Đào tạo 'chốt' thi lớp 10 ba môn, từ năm học tới thi hai môn",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-23 12:31",
+      "link": "https://tuoitre.vn/bo-giao-duc-va-dao-tao-chot-thi-lop-10-ba-mon-100261120160354192.htm",
+      "tom_tat": "Bộ GD-ĐT vừa ban hành quy chế mới: kỳ thi lớp 10 năm học 2027-2028 vẫn gồm 3 môn, từ năm học 2028-2029 chuyển sang thi 2 môn Toán và Ngữ văn. Theo Bộ, thi ổn định hai môn giúp học sinh chủ động kế hoạch học tập và giảm ôn tập dàn trải.",
+      "vi_sao": "Đây là thay đổi lớn với kế hoạch dạy và ôn tập ở THCS: học sinh lớp 9 năm nay chưa bị ảnh hưởng, lứa lớp 8 sẽ là lứa đầu tiên thi 2 môn.",
+      "nguon_khac": [
+        {
+          "bao": "Thanh Niên",
+          "tieu_de": "Chốt thi 2 môn toán và ngữ văn vào lớp 10 nhưng lùi sang năm 2028",
+          "link": "https://thanhnien.vn/chot-thi-2-mon-toan-va-ngu-van-vao-lop-10-nhung-lui-sang-nam-2028-18526122312133153.htm"
+        },
+        {
+          "bao": "VnExpress",
+          "tieu_de": "Thi lớp 10 năm 2027 vẫn với ba môn",
+          "link": "https://vnexpress.net/thi-lop-10-nam-2027-van-voi-ba-mon-5153357.html"
+        },
+        {
+          "bao": "Dân Trí",
+          "tieu_de": "\"Chốt\" thi lớp 10 THPT năm 2027 gồm 3 môn",
+          "link": "https://dantri.com.vn/giao-duc/chot-thi-lop-10-thpt-nam-2027-gom-3-mon-20261210211942188.htm"
+        },
+        {
+          "bao": "VietnamNet",
+          "tieu_de": "Bộ GD-ĐT chốt phương án thi lớp 10 năm 2027 với 3 môn",
+          "link": "https://vietnamnet.vn/bo-gd-dt-chot-thi-lop-10-van-bang-3-bai-thi-nam-2027-2582957.html"
+        },
+        {
+          "bao": "VietnamNet",
+          "tieu_de": "Năm học 2028-2029, thi lớp 10 chỉ 2 môn Toán và Ngữ văn",
+          "link": "https://vietnamnet.vn/nam-hoc-2028-2029-thi-lop-10-chi-2-mon-toan-va-ngu-van-2587809.html"
+        },
+        {
+          "bao": "Dân Trí",
+          "tieu_de": "Vì sao thi vào lớp 10 chỉ còn 2 môn toán, văn từ 2028?",
+          "link": "https://dantri.com.vn/giao-duc/vi-sao-thi-vao-lop-10-chi-con-2-mon-toan-van-tu-2028-20261223144451790.htm"
+        },
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "Vì sao Bộ GD-ĐT chọn toán, văn làm hai môn thi vào lớp 10 từ năm 2028?",
+          "link": "https://tuoitre.vn/vi-sao-bo-gd-dt-chon-toan-van-lam-hai-mon-thi-vao-lop-10-tu-nam-2028-100261223131016367.htm"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Giáo dục",
+      "tieu_de": "TPHCM yêu cầu trường học không gửi danh sách học sinh lên nhóm Zalo, Facebook",
+      "bao": "VietnamNet",
+      "ngay": "2026-12-23 18:13",
+      "link": "https://vietnamnet.vn/truong-hoc-tphcm-khong-gui-danh-sach-hoc-sinh-len-zalo-facebook-2587921.html",
+      "tom_tat": "Sở GD-ĐT TP.HCM yêu cầu các trường chấm dứt gửi danh sách, hồ sơ cá nhân của học sinh lên nhóm Zalo, Facebook. Các trường cũng phải siết quyền truy cập và không chia sẻ công khai tệp dữ liệu trên Google Forms, Google Sheets, do tình trạng lộ, mất dữ liệu trong ngành diễn biến phức tạp.",
+      "vi_sao": "Gửi danh sách lớp qua Zalo hay để mở file Google Sheets là thói quen rất phổ biến, nên thầy cô ở nơi khác cũng nên rà lại.",
+      "nguon_khac": [
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "TP.HCM yêu cầu trường học chấm dứt gửi danh sách học sinh lên nhóm Zalo, Facebook",
+          "link": "https://tuoitre.vn/tphcm-yeu-cau-truong-hoc-cham-dut-gui-danh-sach-hoc-sinh-len-nhom-zalo-facebook-100261223142550165.htm"
+        },
+        {
+          "bao": "Thanh Niên",
+          "tieu_de": "Nguy cơ lộ thông tin học sinh, phụ huynh: Sở GD-ĐT TP.HCM chỉ đạo chấn chỉnh",
+          "link": "https://thanhnien.vn/nguy-co-lo-thong-tin-hoc-sinh-phu-huynh-so-gd-dt-tphcm-chi-dao-khan-185261223095918719.htm"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Giáo dục",
+      "tieu_de": "Sở GD-ĐT TP.HCM dự kiến chọn tiếng Anh làm môn thi thứ ba vào lớp 10",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-23 15:46",
+      "link": "https://tuoitre.vn/so-gd-dt-tphcm-du-kien-chon-tieng-anh-lam-mon-thi-thu-ba-vao-lop-10-100261223153359795.htm",
+      "tom_tat": "Sở GD-ĐT TP.HCM dự kiến đề xuất UBND thành phố chọn tiếng Anh làm môn thi thứ ba, bên cạnh Toán và Ngữ văn, trong kỳ thi lớp 10 năm học 2027-2028. Sở dự kiến báo cáo phương án vào ngày 24/12. Cùng ngày, Đà Nẵng cũng đã công bố môn thi thứ ba của mình.",
+      "vi_sao": "Các địa phương bắt đầu chốt môn thứ ba, giúp học sinh lớp 9 sớm có kế hoạch ôn tập; phương án của TP.HCM hiện mới là dự kiến.",
+      "nguon_khac": [
+        {
+          "bao": "Thanh Niên",
+          "tieu_de": "Thi lớp 10 TP.HCM 2027 có 3 môn bắt buộc, đề xuất môn thứ 3 là ngoại ngữ",
+          "link": "https://thanhnien.vn/thi-lop-10-tphcm-2027-co-3-mon-bat-buoc-de-xuat-mon-thu-3-la-ngoai-ngu-185261223175327864.htm"
+        },
+        {
+          "bao": "Dân Trí",
+          "tieu_de": "TPHCM dự kiến chọn tiếng Anh là môn thi thứ ba vào lớp 10",
+          "link": "https://dantri.com.vn/giao-duc/tphcm-du-kien-chon-tieng-anh-la-mon-thi-thu-ba-vao-lop-10-20261223175257230.htm"
+        },
+        {
+          "bao": "VnExpress",
+          "tieu_de": "TP HCM dự kiến chọn tiếng Anh là môn thứ 3 thi lớp 10",
+          "link": "https://vnexpress.net/tp-hcm-du-kien-chon-tieng-anh-la-mon-thu-3-thi-lop-10-5159419.html"
+        },
+        {
+          "bao": "Thanh Niên",
+          "tieu_de": "Đà Nẵng chính thức công bố môn thi thứ 3 vào lớp 10 năm 2027",
+          "link": "https://thanhnien.vn/da-nang-chinh-thuc-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-185261223181409225.htm"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Công nghệ & AI",
+      "tieu_de": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Nâng tầm 'Bình dân học vụ số' thành nhiệm vụ phát triển năng lực con người Việt Nam trong thời đại mới",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-23 11:20",
+      "link": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-nang-tam-binh-dan-hoc-vu-so-thanh-nhiem-vu-phat-trien-nang-luc-con-nguoi-viet-nam-trong-thoi-dai-moi-100261223101835154.htm",
+      "tom_tat": "Tổng Bí thư, Chủ tịch nước Tô Lâm đề nghị nâng tầm 'Bình dân học vụ số' thành nhiệm vụ phát triển năng lực con người Việt Nam. Ông lưu ý phải tránh bệnh hình thức, không để đây trở thành phong trào thi lấy chứng chỉ trên môi trường số.",
+      "vi_sao": "Định hướng này gắn trực tiếp với việc bồi dưỡng năng lực số cho giáo viên và học sinh: học để làm việc tốt hơn, không phải để có chứng chỉ.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Công nghệ & AI",
+      "tieu_de": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
+      "bao": "VnExpress",
+      "ngay": "2026-12-23 07:00",
+      "link": "https://vnexpress.net/gioi-chuyen-gia-lo-ngai-con-nguoi-chua-hieu-cach-ai-hoat-dong-5158422.html",
+      "tom_tat": "Lãnh đạo các công ty AI như Dario Amodei, Sundar Pichai và Sam Altman thừa nhận chưa thể hiểu rõ những gì diễn ra bên trong mô hình AI, làm dấy lên lo ngại về an toàn. Dân Trí cũng nêu nguy cơ con người bỏ lọt sai sót khi các tác nhân AI ngày càng tự chủ.",
+      "vi_sao": "Một dẫn chứng tốt để nhắc học sinh luôn kiểm chứng câu trả lời của AI thay vì tin hoàn toàn.",
+      "nguon_khac": [
+        {
+          "bao": "Dân Trí",
+          "tieu_de": "Con người có đang mất khả năng giám sát và kiểm soát AI?",
+          "link": "https://dantri.com.vn/cong-nghe/con-nguoi-co-dang-mat-kha-nang-giam-sat-va-kiem-soat-ai-20261223173132119.htm"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Công nghệ & AI",
+      "tieu_de": "AI giả làm 'con mồi', tiếp cận hàng trăm kẻ lừa đảo",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-23 08:17",
+      "link": "https://tuoitre.vn/ai-gia-lam-con-moi-tiep-can-hang-tram-ke-lua-dao-100261223074454946.htm",
+      "tom_tat": "Ba tác nhân AI được tạo hồ sơ như người thật đã chủ động trò chuyện với hơn 100 đối tượng tình nghi lừa đảo. Qua đó phát hiện các ví tiền mã hóa và hàng trăm tài khoản đáng ngờ trên mạng xã hội.",
+      "vi_sao": "Cho thấy AI có thể dùng để chống lừa đảo, đồng thời nhắc rằng hồ sơ trông như người thật trên mạng có thể do máy tạo ra.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Tài chính & Đầu tư",
+      "tieu_de": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+      "bao": "VnExpress",
+      "ngay": "2026-12-23 14:10",
+      "link": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
+      "tom_tat": "Bộ Tài chính đề xuất thu lại thuế giá trị gia tăng 10% với xăng dầu từ ngày 1/1/2027, sau 9 tháng không áp thuế này. Thuế bảo vệ môi trường được đề xuất giữ ở mức 0 đồng, thuế nhập khẩu ưu đãi 0% kéo dài đến hết tháng 3/2027.",
+      "vi_sao": "Nếu được thông qua, đề xuất sẽ tác động tới giá xăng dầu và chi phí đi lại của các gia đình ngay trước Tết.",
+      "nguon_khac": [
+        {
+          "bao": "VietnamNet",
+          "tieu_de": "Xăng, dầu có thể chịu thuế VAT 10% trở lại từ ngày 1/1/2027",
+          "link": "https://vietnamnet.vn/xang-dau-co-the-chiu-thue-vat-10-tro-lai-tu-ngay-1-1-2027-2587903.html"
+        },
+        {
+          "bao": "Dân Trí",
+          "tieu_de": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?",
+          "link": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-de-xuat-thu-lai-thue-vat-10-gia-xang-dau-se-tang-bao-nhieu-20261223150926262.htm"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Tài chính & Đầu tư",
+      "tieu_de": "NHNN siết xác minh tài khoản, khách nghi gian lận, lừa đảo phải đến quầy",
+      "bao": "Dân Trí",
+      "ngay": "2026-12-23 17:24",
+      "link": "https://dantri.com.vn/kinh-doanh/nhnn-siet-xac-minh-tai-khoan-khach-nghi-gian-lan-lua-dao-phai-den-quay-20261223150435491.htm",
+      "tom_tat": "Ngân hàng Nhà nước cho biết tài khoản thuộc diện nghi ngờ lừa đảo, gian lận sẽ bị tạm dừng giao dịch điện tử và chủ tài khoản được mời tới quầy để xác minh. Người có nhiều tài khoản ở nhiều nơi và thuộc diện nghi ngờ sẽ phải làm rõ mục đích mở tài khoản và dòng tiền.",
+      "vi_sao": "Người dùng nên biết quy trình này để phân biệt yêu cầu xác minh thật tại quầy với các cuộc gọi mạo danh ngân hàng.",
+      "nguon_khac": [
+        {
+          "bao": "VnExpress",
+          "tieu_de": "Sẽ rà soát người có quá nhiều tài khoản ngân hàng, nghi liên quan lừa đảo",
+          "link": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html"
+        },
+        {
+          "bao": "VietnamNet",
+          "tieu_de": "Ngân hàng sẽ rà soát khách hàng có nhiều tài khoản",
+          "link": "https://vietnamnet.vn/ngan-hang-se-ra-soat-khach-hang-co-nhieu-tai-khoan-2587896.html"
+        },
+        {
+          "bao": "Thanh Niên",
+          "tieu_de": "Ngân hàng sẽ tạm dừng giao dịch những tài khoản có dấu hiệu đáng ngờ",
+          "link": "https://thanhnien.vn/ngan-hang-se-tam-dung-giao-dich-ra-soat-muc-dich-mo-nhieu-tai-khoan-cua-khach-185261223133457965.htm"
+        },
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "Người có nhiều tài khoản ngân hàng, nghi ngờ lừa đảo sẽ được mời đến đối chiếu thông tin",
+          "link": "https://tuoitre.vn/nguoi-co-nhieu-tai-khoan-ngan-hang-se-duoc-moi-den-doi-chieu-thong-tin-xac-minh-dong-tien-10026122312503424.htm"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Tài chính & Đầu tư",
+      "tieu_de": "VN-Index giảm về sát 1.600 điểm, cổ phiếu ngân hàng bị bán mạnh",
+      "bao": "Dân Trí",
+      "ngay": "2026-12-23 16:28",
+      "link": "https://dantri.com.vn/kinh-doanh/vn-index-giam-ve-sat-1600-diem-co-phieu-ngan-hang-bi-ban-manh-20261223155504686.htm",
+      "tom_tat": "Phiên 23/12, VN-Index giảm 14 điểm về 1.606 điểm, vùng thấp nhất gần 9 tháng; khối ngoại bán ròng hàng trăm tỷ đồng, tập trung ở nhóm ngân hàng. Giá trị khớp lệnh trên HoSE chưa tới 6.700 tỷ đồng, thấp nhất từ giữa tháng 4/2025. Đây cũng là phiên cuối của 299 cổ phiếu trên HNX trước khi chuyển sang HoSE.",
+      "vi_sao": "Thị trường quay lại giảm sau phiên hồi phục hôm trước; người đang giữ cổ phiếu HNX không phải làm thủ tục gì khi chuyển sàn.",
+      "nguon_khac": [
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "VN-Index về vùng thấp nhất gần 9 tháng, HNX-Index 'chia tay' trong sắc xanh",
+          "link": "https://tuoitre.vn/vn-index-ve-vung-thap-nhat-gan-9-thang-hnx-index-chia-tay-trong-sac-xanh-100261223153617069.htm"
+        },
+        {
+          "bao": "VnExpress",
+          "tieu_de": "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+          "link": "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html"
+        },
+        {
+          "bao": "Dân Trí",
+          "tieu_de": "Hôm nay, toàn bộ cổ phiếu sàn HNX “chuyển nhà” sang HoSE",
+          "link": "https://dantri.com.vn/kinh-doanh/hom-nay-toan-bo-co-phieu-san-hnx-chuyen-nha-sang-hose-20261222220854638.htm"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Sức khỏe",
+      "tieu_de": "Bộ Y tế phát cảnh báo sau 3 ca MERS-CoV tại Trung Quốc",
+      "bao": "Dân Trí",
+      "ngay": "2026-12-23 14:29",
+      "link": "https://dantri.com.vn/suc-khoe/bo-y-te-phat-canh-bao-sau-3-ca-mers-cov-tai-trung-quoc-20261223141757713.htm",
+      "tom_tat": "Trung Quốc ghi nhận 3 ca mắc MERS-CoV tại Tân Cương, trong đó 1 ca tử vong. Cục Phòng bệnh (Bộ Y tế) cảnh báo virus có thể vào Việt Nam qua người nhập cảnh, khuyến cáo người dân không hoang mang nhưng không chủ quan, theo dõi sức khỏe khi trở về từ vùng có dịch.",
+      "vi_sao": "Dịp cuối năm nhiều người đi lại, du lịch; gia đình có người vừa về từ vùng có dịch cần chú ý theo dõi sức khỏe.",
+      "nguon_khac": [
+        {
+          "bao": "VnExpress",
+          "tieu_de": "Bộ Y tế cảnh báo dịch MERS sau khi Trung Quốc ghi nhận 3 ca nhiễm",
+          "link": "https://vnexpress.net/bo-y-te-canh-bao-dich-mers-sau-khi-trung-quoc-ghi-nhan-3-ca-nhiem-5159356.html"
+        },
+        {
+          "bao": "VietnamNet",
+          "tieu_de": "1 ca tử vong do MERS-CoV tại Trung Quốc, Bộ Y tế cảnh báo khẩn",
+          "link": "https://vietnamnet.vn/1-ca-tu-vong-do-mers-cov-tai-trung-quoc-bo-y-te-canh-bao-khan-2587847.html"
+        },
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "Bộ Y tế khuyến cáo cảnh giác với loại vi rút Corona sau khi Trung Quốc ghi nhận ca mắc",
+          "link": "https://tuoitre.vn/bo-y-te-khuyen-cao-canh-giac-voi-loai-vi-rut-corona-sau-khi-trung-quoc-ghi-nhan-ca-mac-10026122314133209.htm"
+        },
+        {
+          "bao": "Dân Trí",
+          "tieu_de": "Trung Quốc ghi nhận 3 ca MERS-CoV, nguy cơ bùng phát dịch đến đâu?",
+          "link": "https://dantri.com.vn/suc-khoe/trung-quoc-ghi-nhan-3-ca-mers-cov-nguy-co-bung-phat-dich-den-dau-20261222152028455.htm"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Sức khỏe",
+      "tieu_de": "Bộ Y tế cảnh báo cúm mùa đang gia tăng: Ai dễ trở nặng, khi nào nên đến bệnh viện?",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-23 15:54",
+      "link": "https://tuoitre.vn/bo-y-te-canh-bao-cum-mua-dang-gia-tang-ai-de-tro-nang-khi-nao-nen-den-benh-vien-100261223145837821.htm",
+      "tom_tat": "Cục Phòng bệnh (Bộ Y tế) cảnh báo cúm mùa đang có xu hướng gia tăng trên toàn cầu. Tại Việt Nam, nguy cơ lây lan có thể tăng dịp cuối năm, Tết và mùa lễ hội do đi lại, tụ tập đông người.",
+      "vi_sao": "Lớp học đông là nơi cúm dễ lây; thầy cô có thể nhắc học sinh và phụ huynh chủ động phòng bệnh trước kỳ nghỉ.",
+      "nguon_khac": [
+        {
+          "bao": "VietnamNet",
+          "tieu_de": "Nguy cơ lây nhiễm cúm mùa gia tăng, nhóm người cần đặc biệt lưu ý",
+          "link": "https://vietnamnet.vn/nguy-co-lay-nhiem-cum-mua-gia-tang-nhom-nguoi-can-dac-biet-luu-y-2587840.html"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Sức khỏe",
+      "tieu_de": "TP.HCM hỗ trợ 100% mức đóng bảo hiểm y tế cho người từ 60 đến dưới 65 tuổi, cấp thẻ khi nào?",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-23 19:23",
+      "link": "https://tuoitre.vn/tphcm-ho-tro-100-muc-dong-bao-hiem-y-te-cho-nguoi-tu-60-den-duoi-65-tuoi-cap-the-khi-nao-100261223172317003.htm",
+      "tom_tat": "Từ ngày 1/1/2027, TP.HCM hỗ trợ 100% mức đóng bảo hiểm y tế cho người từ đủ 60 đến dưới 65 tuổi thường trú trên địa bàn, nếu chưa được hỗ trợ từ chính sách khác.",
+      "vi_sao": "Gia đình có ông bà, cha mẹ trong độ tuổi này ở TP.HCM nên biết để theo dõi việc cấp thẻ.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Khoa học",
+      "tieu_de": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
+      "bao": "VnExpress",
+      "ngay": "2026-12-23 04:40",
+      "link": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html",
+      "tom_tat": "Lần đầu tiên, tên lửa Starship của SpaceX bay lên quỹ đạo rồi trở về Trái Đất nguyên vẹn, cả hai tầng được cánh tay robot \"đũa gắp\" bắt thành công. Thành tựu này đưa SpaceX tiến gần khả năng tái sử dụng hoàn toàn tên lửa.",
+      "vi_sao": "Câu chuyện nhiều lần thất bại rồi cải tiến của Starship là ví dụ sinh động cho bài học STEM về quy trình thiết kế kỹ thuật.",
+      "nguon_khac": [
+        {
+          "bao": "Tuổi Trẻ",
+          "tieu_de": "SpaceX lập kỳ tích thu hồi thành công cả hai tầng tên lửa Starship sau khi phóng",
+          "link": "https://tuoitre.vn/spacex-lap-ky-tich-thu-hoi-thanh-cong-ca-hai-tang-ten-lua-starship-sau-khi-phong-100261223102248457.htm"
+        },
+        {
+          "bao": "VnExpress",
+          "tieu_de": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
+          "link": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html"
+        },
+        {
+          "bao": "VnExpress",
+          "tieu_de": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
+          "link": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html"
+        }
+      ]
+    },
+    {
+      "linh_vuc": "Khoa học",
+      "tieu_de": "Xe tự hành Curiosity lập kỷ lục hoạt động lâu nhất trên sao Hỏa",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-23 11:44",
+      "link": "https://tuoitre.vn/xe-tu-hanh-curiosity-lap-ky-luc-hoat-dong-lau-nhat-tren-sao-hoa-100261223110607664.htm",
+      "tom_tat": "Xe tự hành Curiosity của NASA đã hoạt động 5.112 ngày trên sao Hỏa, vượt kỷ lục 5.111 ngày của Opportunity, và tiếp tục khám phá núi Sharp.",
+      "vi_sao": "Con số dễ nhớ để gợi học sinh tính ra số năm và tìm hiểu cách con người khám phá sao Hỏa.",
+      "nguon_khac": []
+    },
+    {
+      "linh_vuc": "Khoa học",
+      "tieu_de": "Thái Lan tặng Việt Nam 12 sếu đầu đỏ, thêm hy vọng hồi sinh đàn sếu ở Tràm Chim",
+      "bao": "Tuổi Trẻ",
+      "ngay": "2026-12-23 15:58",
+      "link": "https://tuoitre.vn/thai-lan-tang-viet-nam-12-seu-dau-do-them-hy-vong-hoi-sinh-dan-seu-o-tram-chim-100261223150709125.htm",
+      "tom_tat": "12 con sếu đầu đỏ do Thái Lan tặng được chở bằng máy bay đến TP.HCM, sau đó đưa về Vườn quốc gia Tràm Chim để chăm sóc, bảo tồn và nhân giống.",
+      "vi_sao": "Ví dụ gần gũi ở Việt Nam cho bài học về đa dạng sinh học và bảo tồn loài quý hiếm.",
+      "nguon_khac": []
+    }
+  ]
+}
